@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <style>
+        body { margin: 0; font-family: sans-serif; }
+        /* Estilos generales para que se vea ordenado */
+        section { padding: 20px; border-bottom: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+
+    <nav id="navbar">
+        <nav class="navbar">
+    <div class="nav-container">
+        
+        <a href="#" class="nav-logo">
+            <div class="logo-icon">
+                <span class="logo-letter">B</span>
+            </div>
+            <span class="logo-text">
+                BEGA <span class="text-primary">Designers</span>
+            </span>
+        </a>
+
+        <div class="desktop-menu">
+            <div class="dropdown">
+                <button class="nav-link dropdown-btn">
+                    Servicios 
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <div class="dropdown-content">
+                    <a href="#servicios">Diseño web y programación</a>
+                    <a href="#servicios">Diseño industrial</a>
+                    <a href="#servicios">Fotografía, video y edición</a>
+                    <a href="#servicios">Diseño gráfico</a>
+                    <a href="#servicios">Animación 2D</a>
+                    <a href="#servicios">Diseño arquitectónico</a>
+                </div>
+            </div>
+
+            <a href="#nosotros" class="nav-link">Nosotros</a>
+            <a href="#contacto" class="nav-link">Contacto</a>
+
+            <div class="social-icons">
+                <a href="https://www.facebook.com/share/15kPhnLPT5/" target="_blank" class="social-link">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/bega_designers/" target="_blank" class="social-link">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                </a>
+                <a href="mailto:begadesigners@gmail.com" class="social-link">
+                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </a>
+            </div>
+        </div>
+
+        <button class="mobile-toggle" id="mobile-toggle-btn">
+            <svg id="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <p class="mobile-label">SERVICIOS</p>
+        <a href="#servicios" class="mobile-link">Diseño web y programación</a>
+        <a href="#servicios" class="mobile-link">Diseño industrial</a>
+        <a href="#servicios" class="mobile-link">Fotografía, video y edición</a>
+        <a href="#servicios" class="mobile-link">Diseño gráfico</a>
+        <a href="#servicios" class="mobile-link">Animación 2D</a>
+        <a href="#servicios" class="mobile-link">Diseño arquitectónico</a>
+        <div class="mobile-divider"></div>
+        <a href="#nosotros" class="mobile-link">Nosotros</a>
+        <a href="#contacto" class="mobile-link">Contacto</a>
+    </div>
+</nav>
+    </nav>
+
+    <header id="hero">
+        <p>[Aquí va la sección principal]</p>
+    </header>
+
+    <section id="logos">
+        <p>[Aquí van los logos]</p>
+    </section>
+
+    <section id="services">
+        <p>[Aquí van los servicios]</p>
+    </section>
+
+    <section id="about">
+        <p>[Aquí va la info de la empresa]</p>
+    </section>
+
+    <section id="contact">
+        <p>[Aquí va el formulario]</p>
+    </section>
+
+    <footer id="footer">
+        <p>[Aquí va el footer]</p>
+    </footer>
+
+    <div id="whatsapp-btn">
+        <button>WhatsApp</button>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+    const mobileBtn = document.getElementById('mobile-toggle-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', () => {
+            // Alternar clase 'active' para mostrar/ocultar menú
+            mobileMenu.classList.toggle('active');
+            
+            // Opcional: Cambiar icono de hamburguesa a X (si quieres)
+            // Esto es más avanzado, por ahora que solo abra/cierre.
+        });
+    }
+});
+    </script>
+</body>
+</html>
